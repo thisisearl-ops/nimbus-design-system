@@ -1,0 +1,139 @@
+/**
+ * Nimbus Design System - CSS Variables
+ * Version: 1.0
+ * Auto-generated from design tokens
+ */
+
+:root {
+  /* Colors - Primary */
+  --color-primary: #1A73E8;
+  --color-primary-hover: #1666CC;
+  --color-primary-active: #0F4FA8;
+
+  /* Colors - Secondary */
+  --color-secondary: #5F6368;
+  --color-secondary-hover: #4A4D52;
+  --color-secondary-active: #3C3F43;
+
+  /* Colors - Semantic */
+  --color-success: #1E8E3E;
+  --color-warning: #F9AB00;
+  --color-error: #D93025;
+  --color-info: #0288D1;
+
+  /* Colors - Surface */
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #F8F9FA;
+  --color-surface-elevated: #FFFFFF;
+  --color-border: #E0E3E7;
+
+  /* Colors - Text */
+  --color-text-primary: #202124;
+  --color-text-secondary: #5F6368;
+  --color-text-disabled: #9AA0A6;
+
+  /* Typography */
+  --font-family: Inter, system-ui, sans-serif;
+
+  /* Type Scale - Display */
+  --text-display-l-size: 48px;
+  --text-display-l-line-height: 56px;
+  --text-display-l-weight: 700;
+  --text-display-m-size: 36px;
+  --text-display-m-line-height: 44px;
+  --text-display-m-weight: 600;
+
+  /* Type Scale - Headline */
+  --text-headline-l-size: 28px;
+  --text-headline-l-line-height: 36px;
+  --text-headline-l-weight: 600;
+  --text-headline-m-size: 24px;
+  --text-headline-m-line-height: 32px;
+  --text-headline-m-weight: 600;
+
+  /* Type Scale - Title */
+  --text-title-l-size: 20px;
+  --text-title-l-line-height: 28px;
+  --text-title-l-weight: 600;
+  --text-title-m-size: 18px;
+  --text-title-m-line-height: 26px;
+  --text-title-m-weight: 600;
+
+  /* Type Scale - Body & Label */
+  --text-body-l-size: 16px;
+  --text-body-l-line-height: 24px;
+  --text-body-l-weight: 400;
+  --text-body-m-size: 14px;
+  --text-body-m-line-height: 20px;
+  --text-body-m-weight: 400;
+  --text-label-size: 12px;
+  --text-label-line-height: 16px;
+  --text-label-weight: 500;
+
+  /* Spacing */
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 2px 4px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 4px 12px rgba(0, 0, 0, 0.10);
+
+  /* Motion */
+  --motion-fast: 120ms ease-out;
+  --motion-medium: 180ms ease;
+  --motion-slow: 240ms ease-in-out;
+
+  /* Component Specific */
+  --button-min-width: 96px;
+  --button-height: 36px;
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 2px;
+  --sidebar-width: 240px;
+  --topbar-height: 56px;
+  --table-row-height: 40px;
+  --table-header-height: 48px;
+}
+
+/* Utility Classes */
+.nimbus-text-primary {
+  color: var(--color-text-primary);
+}
+
+.nimbus-text-secondary {
+  color: var(--color-text-secondary);
+}
+
+.nimbus-bg-primary {
+  background-color: var(--color-primary);
+}
+
+.nimbus-bg-surface {
+  background-color: var(--color-surface);
+}
+
+.nimbus-shadow-sm {
+  box-shadow: var(--shadow-sm);
+}
+
+.nimbus-shadow-md {
+  box-shadow: var(--shadow-md);
+}
+
+.nimbus-shadow-lg {
+  box-shadow: var(--shadow-lg);
+}

@@ -1,0 +1,53 @@
+{
+  "name": "nimbus-design-system",
+  "version": "1.0.0",
+  "description": "Google Cloud–inspired, AI-native, enterprise-grade design system",
+  "main": "index.js",
+  "type": "module",
+  "files": [
+    "tokens/",
+    "components/",
+    "README.md",
+    "DESIGN_SYSTEM_SPEC.md"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./tokens": "./tokens/tokens.json",
+    "./tokens/css": "./tokens/tokens.css",
+    "./tokens/tailwind": "./tokens/tailwind.config.js"
+  },
+  "scripts": {
+    "test": "echo \"No tests yet\"",
+    "build": "echo \"Build step if needed\""
+  },
+  "keywords": [
+    "design-system",
+    "ui",
+    "components",
+    "tailwind",
+    "react",
+    "nextjs",
+    "figma",
+    "design-tokens",
+    "enterprise",
+    "google-cloud",
+    "ai-native"
+  ],
+  "author": "Earl",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/nimbus-design-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/nimbus-design-system/issues"
+  },
+  "homepage": "https://github.com/yourusername/nimbus-design-system#readme",
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}

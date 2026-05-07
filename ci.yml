@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Setup Node.js
+      uses: actions/setup-node@v3
+      with:
+        node-version: '18'
+        
+    - name: Validate JSON tokens
+      run: |
+        if ! command -v jq &> /dev/null; then
+          sudo apt-get update && sudo apt-get install -y jq
+        fi
+        jq empty tokens/tokens.json || exit 1
+        echo "✅ tokens.json is valid"
+        
+    - name: Check file structure
+      run: |
+        required_files=(
+          "README.md"
+          "DESIGN_SYSTEM_SPEC.md"
+          "tokens/tokens.json"
+          "tokens/tokens.css"
+          "tokens/tailwind.config.js"
+          "package.json"
+        )
+        
+        for file in "${required_files[@]}"; do
+          if [ ! -f "$file" ]; then
+            echo "❌ Missing required file: $file"
+            exit 1
+          fi
+        done
+        echo "✅ All required files present"
+        
+    - name: Validate package.json
+      run: |
+        npm install -g npm-check
+        cat package.json | jq empty || exit 1
+        echo "✅ package.json is valid"
